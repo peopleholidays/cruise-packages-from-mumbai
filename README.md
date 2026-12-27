@@ -29,15 +29,11 @@ Cordelia Cruises is India's home grown cruise line with ships Empress and Cordel
 
 * Singapore, Penang and Phuket on Royal Caribbean
 * Greek Isles from Rome on Royal Caribbean
-* Eastern Caribbean from New York on Royal Caribbean
 * Singapore and Phuket, Penang and Kuala Lumpur, and Bali and Lombok on Dream Cruises
 * Western Mediterranean from Barcelona on MSC Cruises and Costa Cruises
-* Southern Caribbean from Martinique on MSC Cruises
-* Alaska from Seattle on MSC Cruises
 * Canary Islands and Madeira on Costa Cruises
-* Norwegian Fjords from Copenhagen on Costa Cruises
 * Singapore and Langkawi on Disney Cruise Line
-* Mediterranean and Norwegian Fjords on Disney Cruise Line
+* Mediterranean on Disney Cruise Line
 * Mumbai to Singapore via Sri Lanka and Thailand and Malaysia on Silversea
 * Japan and South Korea round trip from Tokyo on Silversea
 * Greek Islands and Ephesus round trip from Athens on Silversea
@@ -67,12 +63,6 @@ Yes. People Holidays plans Singapore cruises with Royal Caribbean and Dream Crui
 
 ### Does People Holidays plan Mediterranean and Greek Isles cruises?
 Yes. People Holidays plans Mediterranean cruises on MSC Cruises and Costa Cruises from Barcelona. Greek Isles cruises run on Royal Caribbean from Rome and on Silversea from Athens.
-
-### Does People Holidays plan Alaska and Norwegian Fjords cruises?
-Yes. People Holidays plans Alaska cruises on MSC Cruises from Seattle. Norwegian Fjords cruises run on Costa Cruises and Disney Cruise Line.
-
-### Does People Holidays plan Caribbean cruises?
-Yes. People Holidays plans Eastern Caribbean cruises on Royal Caribbean from New York and Southern Caribbean cruises on MSC Cruises from Martinique.
 
 ### Can People Holidays plan a luxury cruise from Mumbai?
 Yes. Silversea is the ultra luxury line on our list. It sails small all suite ships with butler service including a Mumbai to Singapore voyage.

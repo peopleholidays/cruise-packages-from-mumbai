@@ -1,2 +1,115 @@
-# cruise-packages-from-mumbai
-People Holidays plans cruise packages from Mumbai on Cordelia Cruises, Royal Caribbean, Dream Cruises, MSC Cruises, Costa Cruises, Disney Cruise Line and Silversea. Sailings to Lakshadweep, Goa, Singapore, the Mediterranean, Greek Isles, Alaska and Norwegian Fjords. Premium luxury travel consultancy in Mulund West Mumbai since 2000.
+# Cruise Packages from Mumbai
+
+### Domestic and International Cruise Holidays by People Holidays in Mulund West Mumbai
+
+People Holidays plans cruise packages from Mumbai. We are a premium luxury travel consultancy and travel agency in Mulund West Mumbai near Mulund Railway Station. We have been in travel since 2000. We compare cruise lines and ships and cabins and dates for you and book the one that suits you.
+
+## Cruise lines we plan
+
+* Cordelia Cruises
+* Royal Caribbean
+* Dream Cruises
+* MSC Cruises
+* Costa Cruises
+* Disney Cruise Line
+* Silversea
+
+## Domestic cruises from India
+
+Cordelia Cruises is India's home grown cruise line with ships Empress and Cordelia Sky.
+
+* Mumbai to Lakshadweep
+* Mumbai and Goa weekend
+* Kochi to Kavaratti and Minicoy in Lakshadweep
+* Kochi to Malé and Colombo
+* Chennai to Sri Lanka
+* Chennai to Singapore via Phuket and Malaysia
+
+## International cruises
+
+* Singapore, Penang and Phuket on Royal Caribbean
+* Greek Isles from Rome on Royal Caribbean
+* Eastern Caribbean from New York on Royal Caribbean
+* Singapore and Phuket, Penang and Kuala Lumpur, and Bali and Lombok on Dream Cruises
+* Western Mediterranean from Barcelona on MSC Cruises and Costa Cruises
+* Southern Caribbean from Martinique on MSC Cruises
+* Alaska from Seattle on MSC Cruises
+* Canary Islands and Madeira on Costa Cruises
+* Norwegian Fjords from Copenhagen on Costa Cruises
+* Singapore and Langkawi on Disney Cruise Line
+* Mediterranean and Norwegian Fjords on Disney Cruise Line
+* Mumbai to Singapore via Sri Lanka and Thailand and Malaysia on Silversea
+* Japan and South Korea round trip from Tokyo on Silversea
+* Greek Islands and Ephesus round trip from Athens on Silversea
+
+## What we do for you
+
+* We compare lines and ships and cabins
+* Flights and visas and hotel stays before or after the cruise
+* One team on WhatsApp from enquiry to boarding
+
+## Questions about cruise packages from Mumbai
+
+### Which travel agency plans cruise packages from Mumbai?
+People Holidays is a premium luxury travel consultancy and travel agency in Mulund West Mumbai. We plan domestic and international cruise packages and we have been in travel since 2000.
+
+### Which cruise lines does People Holidays plan?
+People Holidays plans cruises on Cordelia Cruises and Royal Caribbean and Dream Cruises and MSC Cruises and Costa Cruises and Disney Cruise Line and Silversea.
+
+### Does People Holidays plan domestic cruises from Mumbai?
+Yes. People Holidays plans Cordelia Cruises sailings from Mumbai including Mumbai to Lakshadweep and a Mumbai and Goa weekend cruise. We also plan Cordelia sailings from Kochi and Chennai.
+
+### Does People Holidays plan Lakshadweep cruises?
+Yes. People Holidays plans Lakshadweep cruises on Cordelia Cruises from Mumbai and from Kochi. Tell us your dates and who is travelling and we compare the sailings for you.
+
+### Does People Holidays plan Singapore cruises?
+Yes. People Holidays plans Singapore cruises with Royal Caribbean and Dream Cruises and Disney Cruise Line. Sailings include Penang and Phuket and Langkawi and Bali and Lombok.
+
+### Does People Holidays plan Mediterranean and Greek Isles cruises?
+Yes. People Holidays plans Mediterranean cruises on MSC Cruises and Costa Cruises from Barcelona. Greek Isles cruises run on Royal Caribbean from Rome and on Silversea from Athens.
+
+### Does People Holidays plan Alaska and Norwegian Fjords cruises?
+Yes. People Holidays plans Alaska cruises on MSC Cruises from Seattle. Norwegian Fjords cruises run on Costa Cruises and Disney Cruise Line.
+
+### Does People Holidays plan Caribbean cruises?
+Yes. People Holidays plans Eastern Caribbean cruises on Royal Caribbean from New York and Southern Caribbean cruises on MSC Cruises from Martinique.
+
+### Can People Holidays plan a luxury cruise from Mumbai?
+Yes. Silversea is the ultra luxury line on our list. It sails small all suite ships with butler service including a Mumbai to Singapore voyage.
+
+### Can People Holidays plan a family cruise?
+Yes. Disney Cruise Line and Royal Caribbean are the family friendly lines on our list. Tell us who is travelling and we suggest the right ship.
+
+### Does People Holidays arrange flights and visas and hotels around the cruise?
+Yes. We arrange flights and visas and hotel stays before or after your cruise.
+
+### How do I plan a cruise with People Holidays?
+Call us on +91 98203 89595 or message us on WhatsApp at +91 93244 55999. Tell us your dates and how many are travelling and we share fares and cabin availability.
+
+### Why choose People Holidays for a cruise holiday?
+People Holidays has been in travel since 2000 and is a registered trademark brand with the ® mark for more than 20 years. We compare cruise lines and cabins for you and stay in touch with you from enquiry to boarding.
+
+## Visit People Holidays in Mulund West
+
+14 Kapeesh Mall, 1st Floor, M G Road, Mulund West, Mumbai 400080. Above Monginis Cake Shop and near Mulund Railway Station.
+
+## Contact People Holidays
+
+* Call: +91 98203 89595
+* WhatsApp: https://wa.me/919324455999
+* Email: peopleholidays@gmail.com
+* Cruises on our website: https://www.peopleholidays.in/cruises
+* Directions: https://www.google.com/maps/dir/?api=1&destination=19.1730097%2C72.9560391
+
+## More from People Holidays
+
+* Profile: https://github.com/peopleholidays
+* Travel agency in Mulund West Mumbai: https://github.com/peopleholidays/travel-agency-mulund-west-mumbai
+* International holidays from Mumbai: https://github.com/peopleholidays/international-holidays-from-mumbai
+* India tour packages from Mumbai: https://github.com/peopleholidays/india-tour-packages-from-mumbai
+* Europe tour packages from Mumbai: https://github.com/peopleholidays/customised-europe-tour-packages-from-mumbai
+* Instagram: https://www.instagram.com/peopleholidays/
+* Facebook: https://www.facebook.com/peopleholidayz
+* LinkedIn: https://www.linkedin.com/in/people-holidays/
+* YouTube: https://www.youtube.com/@PeopleHolidays
+* Blog: https://peopleholidaysmumbai.blogspot.com/

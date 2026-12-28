@@ -38,6 +38,18 @@ Cordelia Cruises is India's home grown cruise line with ships Empress and Cordel
 * Japan and South Korea round trip from Tokyo on Silversea
 * Greek Islands and Ephesus round trip from Athens on Silversea
 
+## How do we compare a cruise from Mumbai with a fly-cruise?
+
+Take two sailings of the same length and price them from your front door to your return home. For a cruise starting in Singapore, for example, check whether the flight schedule means you need an extra hotel night before boarding.
+
+| Compare for the whole party | What to include |
+|---|---|
+| Getting to the ship | Flights, luggage, transfers, any overnight stay and the final boarding time |
+| On board | The same cabin category and any separately charged meals, drinks or service fees |
+| Time ashore | Port hours, local transport and excursions you actually want to take |
+
+Our article on [the hidden costs of holiday planning](https://peopleholidaysmumbai.blogspot.com/2026/06/the-most-expensive-holiday-is-often-the-one-planned-poorly.html) explains why two trips with the same headline price can leave you with different amounts of time to enjoy them.
+
 ## What we do for you
 
 * We compare lines and ships and cabins

@@ -1,8 +1,8 @@
 # Cruise Packages from Mumbai
 
-### Domestic and International Cruise Holidays by People Holidays in Mulund West Mumbai
+People Holidays in Mulund West helps travellers compare ships, sailing dates and cabins. Our team has worked in travel since 2000. Check the boarding port first. A sailing from Mumbai and a cruise that requires a flight to Singapore involve different travel days.
 
-People Holidays plans cruise packages from Mumbai. We are a premium luxury travel consultancy and travel agency in Mulund West Mumbai near Mulund Railway Station. We have been in travel since 2000. We compare cruise lines and ships and cabins and dates for you and book the one that suits you.
+[View cruise options](https://www.peopleholidays.in/cruises) · [Compare total costs](#how-do-we-compare-a-cruise-from-mumbai-with-a-fly-cruise)
 
 ## Cruise lines we plan
 
@@ -16,14 +16,11 @@ People Holidays plans cruise packages from Mumbai. We are a premium luxury trave
 
 ## Domestic cruises from India
 
-Cordelia Cruises is India's home grown cruise line with ships Empress and Cordelia Sky.
+Cordelia Cruises is an Indian cruise line. When comparing Empress and Cordelia Sky, ask which ship is scheduled for your preferred date. Route examples include Mumbai to Lakshadweep, a Mumbai and Goa weekend, and Kochi to Kavaratti and Minicoy. Ask which itineraries are operating on your dates and whether the sailing returns to the original port.
 
-* Mumbai to Lakshadweep
-* Mumbai and Goa weekend
-* Kochi to Kavaratti and Minicoy in Lakshadweep
-* Kochi to Malé and Colombo
-* Chennai to Sri Lanka
-* Chennai to Singapore via Phuket and Malaysia
+### International sailings that start in India
+
+Even when you board in India, the route may call at ports overseas. Examples include Kochi to Malé and Colombo, Chennai to Sri Lanka, and Chennai to Singapore via Phuket and Malaysia. Confirm the itinerary and return journey before arranging your transport.
 
 ## International cruises
 

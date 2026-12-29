@@ -1,39 +1,31 @@
-# Cruise Packages from Mumbai
+# Cruise packages from Mumbai
 
-People Holidays in Mulund West helps travellers compare ships, sailing dates and cabins. Our team has worked in travel since 2000. Check the boarding port first. A sailing from Mumbai and a cruise that requires a flight to Singapore involve different travel days.
+**Where will you board the ship?** A cruise booked in Mumbai may sail from Mumbai, another Indian port or overseas. Compare the time from leaving home to returning home. A four-night cruise from Singapore can require more leave than a four-night sailing from Mumbai.
 
-[View cruise options](https://www.peopleholidays.in/cruises) · [Compare total costs](#how-do-we-compare-a-cruise-from-mumbai-with-a-fly-cruise)
-
-## Cruise lines we plan
-
-* Cordelia Cruises
-* Royal Caribbean
-* Dream Cruises
-* MSC Cruises
-* Costa Cruises
-* Disney Cruise Line
-* Silversea
+People Holidays in Mulund West, Mumbai, helps families compare ships, cabins, departures and travel to the port. [Browse the cruise collection](https://www.peopleholidays.in/cruises) or [compare the full cost](#how-do-we-compare-a-cruise-from-mumbai-with-a-fly-cruise).
 
 ## Domestic cruises from India
 
-Cordelia Cruises is an Indian cruise line. When comparing Empress and Cordelia Sky, ask which ship is scheduled for your preferred date. Route examples include Mumbai to Lakshadweep, a Mumbai and Goa weekend, and Kochi to Kavaratti and Minicoy. Ask which itineraries are operating on your dates and whether the sailing returns to the original port.
+| Sample Cordelia Sky sailing | Trip length and port call | What to consider |
+|---|---|---|
+| [Mumbai to Goa and back](https://www.peopleholidays.in/packages/cordelia-sky-mumbai-goa-weekend-3n) | 3 nights, with Goa on day two and a sea day on day three | If you want a beach lunch, check the time ashore and the return deadline for the ship. |
+| [Mumbai to Lakshadweep and back](https://www.peopleholidays.in/packages/cordelia-sky-mumbai-lakshadweep-4n) | 4 nights, with Agatti between two sea days | Ask which island activities are included and what happens to prepaid excursions if a port call changes. |
 
-### International sailings that start in India
-
-Even when you board in India, the route may call at ports overseas. Examples include Kochi to Malé and Colombo, Chennai to Sri Lanka, and Chennai to Singapore via Phuket and Malaysia. Confirm the itinerary and return journey before arranging your transport.
+Check the ship and dates for your sailing. If you prefer to board in Kochi or Chennai, include the journey to the port and the trip home. A cruise starting in India can still call at international ports.
 
 ## International cruises
 
-* Singapore, Penang and Phuket on Royal Caribbean
-* Greek Isles from Rome on Royal Caribbean
-* Singapore and Phuket, Penang and Kuala Lumpur, and Bali and Lombok on Dream Cruises
-* Western Mediterranean from Barcelona on MSC Cruises and Costa Cruises
-* Canary Islands and Madeira on Costa Cruises
-* Singapore and Langkawi on Disney Cruise Line
-* Mediterranean on Disney Cruise Line
-* Mumbai to Singapore via Sri Lanka and Thailand and Malaysia on Silversea
-* Japan and South Korea round trip from Tokyo on Silversea
-* Greek Islands and Ephesus round trip from Athens on Silversea
+On the [four-night Singapore, Penang and Phuket sailing](https://www.peopleholidays.in/packages/navigator-of-the-seas-singapore-penang-phuket-4n), the first two full days are port visits. The sea day comes afterwards. Ask what time you must board in Singapore and whether your flight plan leaves room for a delay.
+
+### Which cruise lines should we compare?
+
+| What you want to compare | Examples from the collection |
+|---|---|
+| A shorter cruise from Singapore | Dream Cruises, Royal Caribbean or Disney Cruise Line |
+| A Mediterranean itinerary | MSC Cruises or Costa Cruises from Barcelona, or a Greek Isles itinerary on Royal Caribbean |
+| A longer international journey | Silversea routes in Asia or the Mediterranean |
+
+Use these as starting points. Check the specific ship, boarding port, final port and operating dates before making plans. For a cruise combined with a [Europe holiday](https://github.com/peopleholidays/customised-europe-tour-packages-from-mumbai), keep the transfer to the ship separate from sightseeing on boarding day.
 
 ## How do we compare a cruise from Mumbai with a fly-cruise?
 
@@ -47,68 +39,28 @@ Take two sailings of the same length and price them from your front door to your
 
 Our article on [the hidden costs of holiday planning](https://peopleholidaysmumbai.blogspot.com/2026/06/the-most-expensive-holiday-is-often-the-one-planned-poorly.html) explains why two trips with the same headline price can leave you with different amounts of time to enjoy them.
 
-## What we do for you
+## Questions to ask before choosing a cabin
 
-* We compare lines and ships and cabins
-* Flights and visas and hotel stays before or after the cruise
-* One team on WhatsApp from enquiry to boarding
+### Can four of us share one cabin?
 
-## Questions about cruise packages from Mumbai
+Request two quotes for the same sailing. Compare one cabin approved for all four passengers with two connecting cabins. Ask for the actual bed layout, including upper berths, and whether the connecting door is confirmed. Two nearby cabins may only connect through the corridor.
 
-### Which travel agency plans cruise packages from Mumbai?
-People Holidays is a premium luxury travel consultancy and travel agency in Mulund West Mumbai. We plan domestic and international cruise packages and we have been in travel since 2000.
+### Is a balcony worth paying for?
 
-### Which cruise lines does People Holidays plan?
-People Holidays plans cruises on Cordelia Cruises and Royal Caribbean and Dream Cruises and MSC Cruises and Costa Cruises and Disney Cruise Line and Silversea.
+Count the hours you expect to spend in the cabin while the ship is sailing. For the Agatti example above, you have two sea days. For the Singapore itinerary, you may spend much of two days ashore. Ask about obstructions and the deck above your proposed cabin.
 
-### Does People Holidays plan domestic cruises from Mumbai?
-Yes. People Holidays plans Cordelia Cruises sailings from Mumbai including Mumbai to Lakshadweep and a Mumbai and Goa weekend cruise. We also plan Cordelia sailings from Kochi and Chennai.
+### Can a parent skip a shore excursion?
 
-### Does People Holidays plan Lakshadweep cruises?
-Yes. People Holidays plans Lakshadweep cruises on Cordelia Cruises from Mumbai and from Kochi. Tell us your dates and who is travelling and we compare the sailings for you.
+Ask whether the parent can stay aboard, which dining venues remain open and whether the planned outing involves steps or a smaller transfer boat. If you split up, agree on a meeting point before going ashore.
 
-### Does People Holidays plan Singapore cruises?
-Yes. People Holidays plans Singapore cruises with Royal Caribbean and Dream Cruises and Disney Cruise Line. Sailings include Penang and Phuket and Langkawi and Bali and Lombok.
+### Which costs can change the final bill?
 
-### Does People Holidays plan Mediterranean and Greek Isles cruises?
-Yes. People Holidays plans Mediterranean cruises on MSC Cruises and Costa Cruises from Barcelona. Greek Isles cruises run on Royal Caribbean from Rome and on Silversea from Athens.
+Compare port charges, gratuities, drinks, Wi-Fi, specialty dining, excursions and transport from the pier. Record the currency and whether each item is charged per cabin, per person or per night. Check travel documents for every port with the operator.
 
-### Can People Holidays plan a luxury cruise from Mumbai?
-Yes. Silversea is the ultra luxury line on our list. It sails small all suite ships with butler service including a Mumbai to Singapore voyage.
+## Request a cruise comparison
 
-### Can People Holidays plan a family cruise?
-Yes. Disney Cruise Line and Royal Caribbean are the family friendly lines on our list. Tell us who is travelling and we suggest the right ship.
+> We are two adults and two children starting in Mumbai. Please compare a three-night Goa sailing with four nights including Agatti. Show one family cabin and two connecting cabins, final port charges, service fees and the time we must report for boarding.
 
-### Does People Holidays arrange flights and visas and hotels around the cruise?
-Yes. We arrange flights and visas and hotel stays before or after your cruise.
+[Draft a WhatsApp enquiry](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20cruise%20guide.%20Can%20you%20confirm%20the%20ship%2C%20boarding%20port%20and%20full%20cabin%20cost%20for%20our%20preferred%20dates%3F) · [Email People Holidays](mailto:plan@peopleholidays.in) · Call +91 98203 89595
 
-### How do I plan a cruise with People Holidays?
-Call us on +91 98203 89595 or message us on WhatsApp at +91 93244 55999. Tell us your dates and how many are travelling and we share fares and cabin availability.
-
-### Why choose People Holidays for a cruise holiday?
-People Holidays has been in travel since 2000 and is a registered trademark brand with the ® mark for more than 20 years. We compare cruise lines and cabins for you and stay in touch with you from enquiry to boarding.
-
-## Visit People Holidays in Mulund West
-
-14 Kapeesh Mall, 1st Floor, M G Road, Mulund West, Mumbai 400080. Above Monginis Cake Shop and near Mulund Railway Station.
-
-## Contact People Holidays
-
-* Call: +91 98203 89595
-* WhatsApp: https://wa.me/919324455999
-* Email: peopleholidays@gmail.com
-* Cruises on our website: https://www.peopleholidays.in/cruises
-* Directions: https://www.google.com/maps/dir/?api=1&destination=19.1730097%2C72.9560391
-
-## More from People Holidays
-
-* Profile: https://github.com/peopleholidays
-* Travel agency in Mulund West Mumbai: https://github.com/peopleholidays/travel-agency-mulund-west-mumbai
-* International holidays from Mumbai: https://github.com/peopleholidays/international-holidays-from-mumbai
-* India tour packages from Mumbai: https://github.com/peopleholidays/india-tour-packages-from-mumbai
-* Europe tour packages from Mumbai: https://github.com/peopleholidays/customised-europe-tour-packages-from-mumbai
-* Instagram: https://www.instagram.com/peopleholidays/
-* Facebook: https://www.facebook.com/peopleholidayz
-* LinkedIn: https://www.linkedin.com/in/people-holidays/
-* YouTube: https://www.youtube.com/@PeopleHolidays
-* Blog: https://peopleholidaysmumbai.blogspot.com/
+[All 15 planning guides](https://github.com/peopleholidays/peopleholidays#travel-planning-guides) · [Mulund West office](https://github.com/peopleholidays/travel-agency-mulund-west-mumbai) · [Contact form](https://www.peopleholidays.in/contact-us)
